@@ -25,7 +25,7 @@ use crate::config::TypeFilteringMode;
 
 pub const APP_ID: &str = "dev.mariinkys.StarryDex";
 /// Bump to force re-extraction of the bundled data on the users' machines.
-pub const CACHE_VERSION: u32 = 12;
+pub const CACHE_VERSION: u32 = 13;
 
 const BUNDLED_POKEDEX: &[u8] = include_bytes!("../../assets/pokedex.bin.gz");
 const BUNDLED_SPRITES: &[u8] = include_bytes!("../../assets/sprites.tar.gz");
