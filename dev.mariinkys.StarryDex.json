@@ -15,9 +15,7 @@
     "--device=dri",
     "--filesystem=xdg-config/cosmic:rw",
     "--talk-name=com.system76.CosmicSettingsDaemon",
-    "--talk-name=com.system76.CosmicSettingsDaemon.*",
-    "--talk-name=com.system76.CosmicSettingsDaemon.Config.*",
-    "--talk-name=com.system76.CosmicSettingsDaemon.State.*"
+    "--talk-name=com.system76.CosmicSettingsDaemon.*"
   ],
   "build-options": {
     "append-path": "/usr/lib/sdk/rust-stable/bin"
